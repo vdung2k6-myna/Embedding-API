@@ -1,0 +1,6 @@
+chunk1,chunk2,chunk3
+"Urgent: System outage detected","Critical: Database connection failed","Immediate: Payment processing error"
+"Urgent: User authentication failure","Critical: API gateway timeout","Immediate: Cache invalidation needed"
+"Urgent: Memory leak detected","Critical: Disk space exhausted","Immediate: Service degradation"
+"Urgent: Security vulnerability found","Critical: SSL certificate expired","Immediate: Rate limit exceeded"
+"Urgent: Data inconsistency detected","Critical: Replication lag high","Immediate: Queue backlog"

@@ -1,0 +1,11 @@
+content,sectionHeader,chunkIndex
+"Machine learning is a subset of artificial intelligence that enables systems to learn and improve from experience without being explicitly programmed. It focuses on developing computer programs that can access data and use it to learn for themselves.","Introduction to Machine Learning",0
+"Neural networks are computing systems inspired by biological neural networks. They consist of interconnected nodes (artificial neurons) that process information using a connectionist approach to computation.","Neural Network Fundamentals",1
+"Natural Language Processing (NLP) combines computational linguistics with machine learning to enable computers to understand, interpret, and generate human language in a valuable way.","Natural Language Processing",2
+"Computer vision enables computers to derive meaningful information from digital images and videos. It involves acquiring, processing, analyzing, and understanding digital images to produce numerical or symbolic information.","Computer Vision Overview",3
+"Deep learning is part of machine learning methods based on artificial neural networks with representation learning. Learning can be supervised, semi-supervised or unsupervised.","Deep Learning Concepts",4
+"Cloud computing delivers computing services over the internet, including servers, storage, databases, networking, software, and analytics. It offers faster innovation, flexible resources, and economies of scale.","Cloud Computing Basics",5
+"Microservices architecture structures an application as a collection of loosely coupled services. Each service is self-contained and implements a single business capability.","Microservices Architecture",6
+"Kubernetes is an open-source container orchestration platform that automates the deployment, scaling, and management of containerized applications. It groups containers into logical units for easy management.","Kubernetes Orchestration",7
+"CI/CD stands for Continuous Integration and Continuous Delivery/Deployment. It is a method to frequently deliver apps to customers by introducing automation into the stages of app development.","CI/CD Pipelines",8
+"Database optimization involves maximizing the speed and efficiency with which data is retrieved and manipulated. This includes query optimization, indexing strategies, and proper schema design.","Database Performance",9

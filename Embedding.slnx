@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AzureOpenAiRateLimiting.Core.Tests/AzureOpenAiRateLimiting.Core.Tests.csproj" />
+  <Project Path="AzureOpenAiRateLimiting.Core/AzureOpenAiRateLimiting.Core.csproj" />
+  <Project Path="Embedding.Api.Tests/Embedding.Api.Tests.csproj" />
+  <Project Path="Embedding.Api/Embedding.Api.csproj" />
+</Solution>
